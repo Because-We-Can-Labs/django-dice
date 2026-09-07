@@ -1,4 +1,4 @@
-# preferences-engine
+# django-dice (aka preferences-engine)
 DICE-inspired AI-powered engine for inferring user preferences
 
 **Acronym DICE stands for** Domain Injected Context Engineering (also rendered as Domain Integrated Context Engineering).
